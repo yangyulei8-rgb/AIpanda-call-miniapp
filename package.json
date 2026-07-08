@@ -1,0 +1,12 @@
+{
+  "name": "cloudbat-call-miniapp",
+  "version": "1.0.0",
+  "description": "云蝠智能小程序外呼后端",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
